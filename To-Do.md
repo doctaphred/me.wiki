@@ -13,3 +13,4 @@
 - mustache
 - handlebars
 - dust.js
+- (not a template engine, but related): https://github.com/github/markup
