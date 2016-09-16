@@ -1,4 +1,7 @@
 # Projects I use a lot
+- IPython
+  - http://ipython.org
+  - https://github.com/ipython/ipython
 - dataset: databases for lazy people
   - https://github.com/pudo/dataset
   - https://dataset.readthedocs.io
