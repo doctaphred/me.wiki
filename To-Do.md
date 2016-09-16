@@ -8,3 +8,7 @@
 - mustache
 - handlebars
 - dust.js
+
+
+# Cool looking services to check out
+- Inch CI: http://inch-ci.org
