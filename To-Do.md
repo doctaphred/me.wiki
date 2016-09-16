@@ -8,6 +8,7 @@
 - Inch CI: http://inch-ci.org
 
 ## Template engines
+- Comparison chart: https://en.wikipedia.org/wiki/Comparison_of_web_template_engines
 - liquid: Safe, customer facing template language for flexible web apps.
   - https://shopify.github.io/liquid/
 - scribble: Scribble is a customer facing template language similar to Liquid build in Ruby
