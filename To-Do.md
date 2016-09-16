@@ -12,6 +12,8 @@
   - https://shopify.github.io/liquid/
 - scribble: Scribble is a customer facing template language similar to Liquid build in Ruby
   - https://github.com/stefankroes/scribble
+- airspeed: A lightweight Python template engine compatible with Velocity
+  - https://github.com/purcell/airspeed
 - mustache
 - handlebars
 - dust.js
