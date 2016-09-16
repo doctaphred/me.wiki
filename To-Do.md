@@ -10,6 +10,8 @@
 ## Template engines
 - liquid: Safe, customer facing template language for flexible web apps.
   - https://shopify.github.io/liquid/
+- scribble: Scribble is a customer facing template language similar to Liquid build in Ruby
+  - https://github.com/stefankroes/scribble
 - mustache
 - handlebars
 - dust.js
