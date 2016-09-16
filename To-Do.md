@@ -18,4 +18,6 @@
 - mustache
 - handlebars
 - dust.js
+- ashes: dust.js for Python
+  - https://github.com/mahmoud/ashes
 - (not a template engine, but related): https://github.com/github/markup
