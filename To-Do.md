@@ -11,6 +11,7 @@
 - Comparison chart: https://en.wikipedia.org/wiki/Comparison_of_web_template_engines
 - liquid: Safe, customer facing template language for flexible web apps.
   - https://shopify.github.io/liquid/
+  - better docs: https://github.com/Shopify/liquid/wiki
 - scribble: Scribble is a customer facing template language similar to Liquid build in Ruby
   - https://github.com/stefankroes/scribble
 - airspeed: A lightweight Python template engine compatible with Velocity
