@@ -1,3 +1,22 @@
+# Projects I use a lot
+- dataset: databases for lazy people
+  - https://github.com/pudo/dataset
+  - https://dataset.readthedocs.io
+- sh: Python process launching
+  - https://github.com/amoffat/sh
+- docopt
+  - http://docopt.org
+  - https://github.com/docopt/docopt
+- tqdm: Super nice and easy progress bar
+  - https://github.com/tqdm/tqdm
+- sqlparse
+  - https://sqlparse.readthedocs.org/
+- pyyaml
+  - https://github.com/yaml/pyyaml
+
+(TODO: many more)
+
+
 # Projects to check out
 - bitarray: efficient arrays of booleans for Python
   - https://github.com/ilanschnell/bitarray
