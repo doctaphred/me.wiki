@@ -8,6 +8,11 @@
 - Inch CI: http://inch-ci.org
 - hook.io: https://hook.io
 
+## Web testing tools
+- https://httpbin.org
+- https://github.com/marak/Faker.js/
+- https://github.com/json-schema-faker/json-schema-faker
+
 ## Template engines
 - Comparison chart: https://en.wikipedia.org/wiki/Comparison_of_web_template_engines
 - liquid: Safe, customer facing template language for flexible web apps.
