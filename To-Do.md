@@ -11,6 +11,7 @@
 ## Web testing tools
 - https://httpbin.org
 - https://github.com/marak/Faker.js/
+  - http://faker.hook.io
 - https://github.com/json-schema-faker/json-schema-faker
   - http://json-schema-faker.js.org
 
