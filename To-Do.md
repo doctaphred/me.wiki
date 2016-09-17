@@ -8,6 +8,10 @@
 - Inch CI: http://inch-ci.org
 - hook.io: https://hook.io
 
+## Development tools
+- thimble: learning-oriented in-browser web editor
+  - https://github.com/mozilla/thimble.mozilla.org
+
 ## Web testing tools
 - https://httpbin.org
 - https://github.com/marak/Faker.js/
