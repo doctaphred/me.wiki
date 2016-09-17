@@ -12,6 +12,7 @@
 - https://httpbin.org
 - https://github.com/marak/Faker.js/
 - https://github.com/json-schema-faker/json-schema-faker
+  - http://json-schema-faker.js.org
 
 ## Template engines
 - Comparison chart: https://en.wikipedia.org/wiki/Comparison_of_web_template_engines
