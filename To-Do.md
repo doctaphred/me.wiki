@@ -1,3 +1,6 @@
+# Stuff I'm working on
+- https://github.com/doctaphred/braille-bytes
+
 # Stuff to check out
 
 ## Projects
