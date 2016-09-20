@@ -25,3 +25,7 @@
   - https://github.com/ilanschnell/bitarray
 - python-bloomfilter: Scalable Bloom Filter implemented in Python
   - https://github.com/jaybaird/python-bloomfilter
+
+
+# Standard library modules to check out
+- faulthandler: https://docs.python.org/dev/library/faulthandler.html
