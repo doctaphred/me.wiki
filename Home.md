@@ -7,8 +7,11 @@
 - [Project Euler](https://github.com/doctaphred/projecteuler)
 - [Tutorials](https://github.com/doctaphred/Tutorials)
 
-## Stuff I'd like to work on
+## Stuff I'm sort of working on
 - [POW!](https://github.com/doctaphred/pow)
+- [emojencode](https://github.com/doctaphred/emojencode)
+
+## Stuff I'd like to actually work on
 - [Stark](https://github.com/doctaphred/stark)
 - [Python categories](https://github.com/doctaphred/categories)
 - [Hashcoin](https://github.com/doctaphred/hashcoin)
