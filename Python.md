@@ -25,6 +25,9 @@
   - https://github.com/ilanschnell/bitarray
 - python-bloomfilter: Scalable Bloom Filter implemented in Python
   - https://github.com/jaybaird/python-bloomfilter
+- argh: arg parsing that doesn't suck
+  - https://github.com/neithere/argh/
+  - http://argh.readthedocs.io/en/latest/
 
 
 # Standard library modules to check out
