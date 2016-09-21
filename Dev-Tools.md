@@ -1,4 +1,4 @@
-# Favorite Dev Tools
+# Favorites
 
 ## General
 - htop: an interactive process viewer for Unix
