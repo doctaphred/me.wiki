@@ -1,7 +1,29 @@
-# Favorites
+# Favorite Software Tools
+
+## General
 - htop: an interactive process viewer for Unix
   - http://hisham.hm/htop/
-
-# Promising (still need to check out more)
 - gping: Ping, but with a graph
   - https://github.com/orf/gping
+- hexfiend: A fast and clever open source hex editor for Mac OS X.
+  - http://ridiculousfish.com/hexfiend/
+
+## Databases
+- sqlitebrowser (sqlite)
+  - http://sqlitebrowser.org
+  - https://github.com/sqlitebrowser/sqlitebrowser
+- Sequel Pro (mysql)
+  - https://www.sequelpro.com
+  - https://github.com/sequelpro/sequelpro
+- Postico (postgres)
+  - https://eggerapps.at/postico/
+  - note: fairly annoying nagware
+
+## Web dev
+- Postman: way nicer than curl
+  - https://www.getpostman.com
+
+# Promising (still need to check out more)
+- DataGrip: JetBrains' integrated database manager
+  - https://www.jetbrains.com/datagrip/features/
+  - https://www.jetbrains.com/help/datagrip/2016.2/getting-started-with-datagrip.html
