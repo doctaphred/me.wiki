@@ -1,4 +1,4 @@
-# Favorite Software Tools
+# Favorite Dev Tools
 
 ## General
 - htop: an interactive process viewer for Unix
@@ -9,6 +9,12 @@
   - http://ridiculousfish.com/hexfiend/
 
 ## Databases
+- pgcli (postgres, command line)
+  - http://pgcli.com
+  - https://github.com/dbcli/pgcli
+- mycli (mysql, command line)
+  - http://mycli.net
+  - https://github.com/dbcli/mycli
 - sqlitebrowser (sqlite)
   - http://sqlitebrowser.org
   - https://github.com/sqlitebrowser/sqlitebrowser
