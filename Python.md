@@ -28,7 +28,9 @@
 - argh: arg parsing that doesn't suck
   - https://github.com/neithere/argh/
   - http://argh.readthedocs.io/en/latest/
-
+- zipline.utils
+  - https://github.com/quantopian/zipline/tree/master/zipline/utils
+  - https://github.com/quantopian/zipline/blob/master/zipline/utils/sentinel.py
 
 # Standard library modules to check out
 - faulthandler: https://docs.python.org/dev/library/faulthandler.html
