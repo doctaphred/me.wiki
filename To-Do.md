@@ -10,6 +10,8 @@
 ## Services
 - Inch CI: http://inch-ci.org
 - hook.io: https://hook.io
+- gemnasium: https://gemnasium.com
+  - scan for outdated or insecure dependencies
 
 ## Development tools
 - thimble: learning-oriented in-browser web editor
