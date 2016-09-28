@@ -12,6 +12,7 @@
 - hook.io: https://hook.io
 - gemnasium: https://gemnasium.com
   - scan for outdated or insecure dependencies
+- more vulnerability scanners: http://techbeacon.com/13-tools-checking-security-risk-open-source-dependencies-0
 
 ## Development tools
 - thimble: learning-oriented in-browser web editor
