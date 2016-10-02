@@ -4,11 +4,11 @@ I spend most of my waking life interacting with computers. It's only natural for
 
 Some people are super passionate about mechanical key switches. I appreciate them too, but I think that key layouts are WAY more important for improving your quality of life at a keyboard.
 
-To date, the three greatest quality of life improvements I have achieved for myself are:
+To date, the three greatest quality of life improvements I have achieved for myself are, in order:
 
-1. Remapping `caps lock` to `control`;
-2. Remapping `control + h/j/k/l` to `left/down/up/right`;
-3. Remapping `tap-control` to `escape`.
+1. Remapping `control + h/j/k/l` to `left/down/up/right`;
+2. Remapping `caps lock` to `control` when held;
+3. Remapping `caps lock` to `escape` when tapped.
 
 All three may be easily enabled on OS X using [Karabiner](https://pqrs.org/osx/karabiner/).
 
