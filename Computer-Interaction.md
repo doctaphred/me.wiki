@@ -41,7 +41,7 @@ I've been regularly changing my layout for 10 months now, and can't quite seem t
   - Respond to pop-up dialogues (`tab`, `shift+tab`, `space`, and optionally `return`)
     - On OS X, be sure to set `System Preferences/Keyboard/Shortcuts/Full Keyboard Access` to `All controls`: this lets you use `tab` and `shift+tab` to focus on any button or check box in a dialogue, and press `space` to "click" it.
   - Switch applications (`cmd+tab`, `cmd+shift+tab`)
-  - Switch application windows (<code>cmd+`</code>, <code>`</code>)
+  - Switch application windows (<code>cmd+\`</code>, <code>cmd+shift+\`</code>)
   - Switch tabs
     - `cmd+shift+[` and `cmd+shift+]` are universal in OS X, but many applications (including browsers, Sublime Text, and Finder) also accept `ctrl+tab` and `ctrl+shift+tab`
   - Delete text (`backspace` or `delete`)
