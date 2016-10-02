@@ -38,7 +38,7 @@ I've been regularly changing my layout for 10 months now, and can't quite seem t
 - Do as much customization as possible in software, rather in the keyboard's firmware, so it will also apply to to your laptop or other keyboard.
   - Karabiner and [BetterTouchTool](https://www.boastr.net) are great for this on OS X.
 - Make sure the left hand can handle all of the following on its own, while the right hand is on the mouse:
-  - Handle pop-up dialogues (`tab`, `shift+tab`, `space`, and optionally `return`)
+  - Respond to pop-up dialogues (`tab`, `shift+tab`, `space`, and optionally `return`)
     - On OS X, be sure to set `System Preferences/Keyboard/Shortcuts/Full Keyboard Access` to `All controls`: this lets you use `tab` and `shift+tab` to focus on any button or check box in a dialogue, and press `space` to "click" it.
   - Switch applications (`cmd+tab`, `cmd+shift+tab`)
   - Switch application windows (<code>cmd+`</code>, <code>`</code>)
