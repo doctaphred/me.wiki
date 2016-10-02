@@ -36,6 +36,7 @@ I've been regularly changing my layout for 10 months now, and can't quite seem t
 - Change things up one step at a time for an easier learning experience.
   - Go ahead and add a thumb shift if you want it, but don't remove the pinkie shifts until you've trained yourself to stop using them, *and* you no longer forget what you re-learned after using a regular keyboard for a few days.
 - Do as much customization as possible in software, rather in the keyboard's firmware, so it will also apply to to your laptop or other keyboard.
+  - Karabiner and [BetterTouchTool](https://www.boastr.net) are great for this on OS X.
 - Make sure the left hand can handle all of the following on its own, while the right hand is on the mouse:
   - Handle pop-up dialogues (`tab`, `shift+tab`, `space`, and optionally `return`)
     - On OS X, be sure to set `System Preferences/Keyboard/Shortcuts/Full Keyboard Access` to `All controls`: this lets you use `tab` and `shift+tab` to focus on any button or check box in a dialogue, and press `space` to "click" it.
