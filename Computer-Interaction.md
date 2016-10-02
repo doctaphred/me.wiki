@@ -46,7 +46,18 @@ I've been regularly changing my layout for 10 months now, and can't quite seem t
     - `cmd+shift+[` and `cmd+shift+]` are universal in OS X, but many applications (including browsers, Sublime Text, and Finder) also accept `ctrl+tab` and `ctrl+shift+tab`
   - Delete text (`backspace` or `delete`)
   - Delete files (`cmd+backspace` on OS X)
+  - Activate your password manager (you *do* use a password manager, right?)
 - Reaching for the number row is even more annoying on an ErgoDox. A layer with a classic number pad layout helps.
 
 
 My current layout: [2016-10-02](https://keyboard-configurator.massdrop.com/ext/ergodox/?referer=8DSDX2&hash=89add16b94a1948836aba513cf284ae4)
+
+Things I like about it:
+- Thumb `shift` makes my pinkies happy.
+- The left hand `cmd` and `alt` are basically perfect; `space` is steadily growing on me too.
+  - An easy-to-reach `alt+arrows` (navigate between words/paragraphs) is a huge plus.
+- Left index is by far the best location I've found for `return` (way better than either thumb or pinky).
+- Karabiner enables `ctrl+h/j/k/l` in software; layer 2 is handy to not have to hold down `ctrl`.
+- Right-hand-only number pad makes entering OTPs way easier.
+- Left-hand-only function keys have a lot of potential.
+- I've bound `F20` to "Mission Control", and `cmd+F20` to "Show Desktop" with BetterTouchTool. Super useful.
