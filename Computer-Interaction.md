@@ -52,7 +52,7 @@ I've been regularly changing my layout for 10 months now, and can't quite seem t
 
 My current layout: [2016-10-02](https://keyboard-configurator.massdrop.com/ext/ergodox/?referer=8DSDX2&hash=89add16b94a1948836aba513cf284ae4)
 
-Things I like about it:
+Pros:
 - Thumb `shift` makes my pinkies happy.
 - The left hand `cmd` and `alt` are basically perfect; `space` is steadily growing on me too.
   - An easy-to-reach `alt+arrows` (navigate between words/paragraphs) is a huge plus.
@@ -61,3 +61,9 @@ Things I like about it:
 - Right-hand-only number pad makes entering OTPs way easier.
 - Left-hand-only function keys have a lot of potential.
 - I've bound `F20` to "Mission Control", and `cmd+F20` to "Show Desktop" with BetterTouchTool. Super useful.
+- Left-hand `home` and `end` are handy for web browsing, especially since both Safari ports of [Vimium](https://vimium.github.io) are unusable.
+
+Cons:
+- `=`/`+` is a bit of a reach.
+- `cmd+space` is a little awkward.
+  - Could just switch to `alt+space`.
