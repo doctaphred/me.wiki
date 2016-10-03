@@ -57,6 +57,6 @@
   - Ruby: https://github.com/msgpack/msgpack-ruby
   - zerorpc: http://www.zerorpc.io
 - protobuf: https://github.com/google/protobuf
-  - (TODO: find the follow-up version from Google)
+- FlatBuffers: https://google.github.io/flatbuffers/
 - Cap'n Proto: https://capnproto.org
   - pycapnp: https://github.com/jparyani/pycapnp
