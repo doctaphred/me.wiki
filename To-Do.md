@@ -54,3 +54,4 @@
 - protobuf: https://github.com/google/protobuf
   - (TODO: find the follow-up version from Google)
 - Cap'n Proto: https://capnproto.org
+  - pycapnp: https://github.com/jparyani/pycapnp
