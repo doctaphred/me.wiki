@@ -55,6 +55,7 @@
   - more info: https://gist.github.com/frsyuki/2908191
   - Python: https://github.com/msgpack/msgpack-python
   - Ruby: https://github.com/msgpack/msgpack-ruby
+  - https://github.com/msgpack-rpc/msgpack-rpc
   - zerorpc: http://www.zerorpc.io
 - protobuf: https://github.com/google/protobuf
 - FlatBuffers: https://google.github.io/flatbuffers/
