@@ -51,6 +51,9 @@
   - HCL: https://github.com/hashicorp/hcl
 - YAML
 - MessagePack: https://msgpack.org
+  - Python: https://github.com/msgpack/msgpack-python
+  - Ruby: https://github.com/msgpack/msgpack-ruby
+  - zerorpc: http://www.zerorpc.io
 - protobuf: https://github.com/google/protobuf
   - (TODO: find the follow-up version from Google)
 - Cap'n Proto: https://capnproto.org
