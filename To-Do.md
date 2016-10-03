@@ -60,3 +60,5 @@
 - FlatBuffers: https://google.github.io/flatbuffers/
 - Cap'n Proto: https://capnproto.org
   - pycapnp: https://github.com/jparyani/pycapnp
+- Transit: https://github.com/cognitect/transit-format
+  - blog post: http://blog.cognitect.com/blog/2014/7/22/transit
