@@ -42,3 +42,15 @@
 - ashes: dust.js for Python
   - https://github.com/mahmoud/ashes
 - (not a template engine, but related): https://github.com/github/markup
+
+## Serialization formats
+- XML
+- JSON
+  - JSON schema: http://json-schema.org
+  - HJSON: https://hjson.org
+  - HCL: https://github.com/hashicorp/hcl
+- YAML
+- MessagePack: https://msgpack.org
+- protobuf: https://github.com/google/protobuf
+  - (TODO: find the follow-up version from Google)
+- Cap'n Proto: https://capnproto.org
