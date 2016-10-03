@@ -49,6 +49,7 @@
   - JSON schema: http://json-schema.org
   - HJSON: https://hjson.org
   - HCL: https://github.com/hashicorp/hcl
+  - BSON: http://bsonspec.org
 - YAML
 - MessagePack: https://msgpack.org
   - Python: https://github.com/msgpack/msgpack-python
