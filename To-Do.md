@@ -52,6 +52,7 @@
   - BSON: http://bsonspec.org
 - YAML
 - MessagePack: https://msgpack.org
+  - more info: https://gist.github.com/frsyuki/2908191
   - Python: https://github.com/msgpack/msgpack-python
   - Ruby: https://github.com/msgpack/msgpack-ruby
   - zerorpc: http://www.zerorpc.io
