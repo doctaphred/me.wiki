@@ -27,6 +27,9 @@
 - https://github.com/json-schema-faker/json-schema-faker
   - http://json-schema-faker.js.org
 
+## Web stuff
+- CSS-only UI controls: http://www.cssflow.com/ui-kits
+
 ## Template engines
 - Comparison chart: https://en.wikipedia.org/wiki/Comparison_of_web_template_engines
 - liquid: Safe, customer facing template language for flexible web apps.
