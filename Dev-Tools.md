@@ -29,6 +29,10 @@
 - Postman: way nicer than curl
   - https://www.getpostman.com
 
+## Fun
+- cdecl: "C gibberish ↔ English"
+  - http://cdecl.org
+
 # Promising (still need to check out more)
 - DataGrip: JetBrains' integrated database manager
   - https://www.jetbrains.com/datagrip/features/
