@@ -33,6 +33,7 @@
   - https://github.com/quantopian/zipline/blob/master/zipline/utils/sentinel.py
 - arrow: better dates and times
   - http://crsmithdev.com/arrow/
+  - https://github.com/crsmithdev/arrow
 
 # Standard library modules to check out
 - faulthandler: https://docs.python.org/dev/library/faulthandler.html
