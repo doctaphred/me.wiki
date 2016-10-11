@@ -72,3 +72,6 @@
 ## New languages and frameworks
 - LÖVE: 2D Lua games: http://love2d.org
   - https://bitbucket.org/rude/love
+
+## Mad science
+- Tensorflow: https://www.tensorflow.org
