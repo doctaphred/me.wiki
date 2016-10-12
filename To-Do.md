@@ -69,6 +69,7 @@
   - pycapnp: https://github.com/jparyani/pycapnp
 - Transit: https://github.com/cognitect/transit-format
   - blog post: http://blog.cognitect.com/blog/2014/7/22/transit
+- Thrift: http://thrift.apache.org
 
 ## New languages and frameworks
 - LÖVE: 2D Lua games: http://love2d.org
