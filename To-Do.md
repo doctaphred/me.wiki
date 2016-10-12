@@ -54,6 +54,7 @@
   - HJSON: https://hjson.org
   - HCL: https://github.com/hashicorp/hcl
   - BSON: http://bsonspec.org
+  - UBJSON: http://ubjson.org
 - YAML
 - MessagePack: https://msgpack.org
   - more info: https://gist.github.com/frsyuki/2908191
