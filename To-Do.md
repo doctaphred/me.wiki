@@ -82,3 +82,6 @@
 ## Mad science
 - Tensorflow: https://www.tensorflow.org
 - LLVM Specializer for Python: http://dev.stephendiehl.com/numpile/
+- llvmlite:
+  - http://llvmlite.pydata.org/en/latest/
+  - https://github.com/numba/llvmlite
