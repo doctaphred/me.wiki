@@ -34,6 +34,9 @@
 - arrow: better dates and times
   - http://crsmithdev.com/arrow/
   - https://github.com/crsmithdev/arrow
+- statsmodels: statistical modeling and econometrics in Python
+  - http://www.statsmodels.org/stable/index.html
+  - https://github.com/statsmodels/statsmodels/
 
 # Standard library modules to check out
 - faulthandler: https://docs.python.org/dev/library/faulthandler.html
