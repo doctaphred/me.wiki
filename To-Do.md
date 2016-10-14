@@ -75,5 +75,8 @@
 - LÖVE: 2D Lua games: http://love2d.org
   - https://bitbucket.org/rude/love
 
+## C stuff
+- uthash: http://troydhanson.github.io/uthash/
+
 ## Mad science
 - Tensorflow: https://www.tensorflow.org
