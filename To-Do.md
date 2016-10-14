@@ -2,7 +2,8 @@
 - https://github.com/doctaphred/braille-bytes
 
 # Stuff to check out
-
+- Hammerspoon: OS X scripting
+  - http://www.hammerspoon.org
 - RAML: http://raml.org
 
 ## Projects
