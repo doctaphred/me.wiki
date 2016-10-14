@@ -77,6 +77,7 @@
 
 ## C stuff
 - uthash: http://troydhanson.github.io/uthash/
+- sparsehash for C11: https://github.com/sparsehash/sparsehash-c11
 
 ## Mad science
 - Tensorflow: https://www.tensorflow.org
