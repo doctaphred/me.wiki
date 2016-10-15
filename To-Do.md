@@ -21,6 +21,8 @@
 ## Development tools
 - thimble: learning-oriented in-browser web editor
   - https://github.com/mozilla/thimble.mozilla.org
+- Hyper.app: another JS terminal
+  - https://hyper.is/
 
 ## Web testing tools
 - https://httpbin.org
