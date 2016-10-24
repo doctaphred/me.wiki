@@ -88,3 +88,6 @@
 - llvmlite:
   - http://llvmlite.pydata.org/en/latest/
   - https://github.com/numba/llvmlite
+
+## OS X apps
+- https://unclutterapp.com
