@@ -23,6 +23,7 @@
   - https://github.com/mozilla/thimble.mozilla.org
 - Hyper.app: another JS terminal
   - https://hyper.is/
+- mitmproxy: https://github.com/mitmproxy/mitmproxy
 
 ## Web testing tools
 - https://httpbin.org
