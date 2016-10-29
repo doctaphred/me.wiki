@@ -75,6 +75,9 @@
   - blog post: http://blog.cognitect.com/blog/2014/7/22/transit
 - Thrift: http://thrift.apache.org
 
+## Markup
+- http://commonmark.org
+
 ## New languages and frameworks
 - LÖVE: 2D Lua games: http://love2d.org
   - https://bitbucket.org/rude/love
