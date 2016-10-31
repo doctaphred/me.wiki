@@ -9,6 +9,9 @@
 ## Projects
 - toxiproxy: A proxy to simulate network and system conditions
   - https://github.com/shopify/toxiproxy
+- glances: A top/htop alternative.
+  - https://nicolargo.github.io/glances/
+  - https://github.com/nicolargo/glances
 
 ## Services
 - Inch CI: http://inch-ci.org
