@@ -1,2 +1,8 @@
-- https://medium.com/swlh/ssh-how-does-it-even-9e43586e4ffc
+# Classics
+- Reflections on Trusting Trust: https://www.ece.cmu.edu/~ganger/712.fall02/papers/p761-thompson.pdf
+
+# Novels
 - The C10K Problem: http://www.kegel.com/c10k.html
+
+# Short Stories
+- https://medium.com/swlh/ssh-how-does-it-even-9e43586e4ffc
