@@ -3,6 +3,7 @@
 
 # Novels
 - The C10K Problem: http://www.kegel.com/c10k.html
+- ØMQ - The Guide: http://zguide.zeromq.org/page:all
 
 # Short Stories
 - https://medium.com/swlh/ssh-how-does-it-even-9e43586e4ffc
