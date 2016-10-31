@@ -10,6 +10,10 @@
 - Bullshit Ipsum: like the Lorem, but with more synergy!
   - http://bullshitipsum.com
 
+## Regexes
+- Python: http://www.pyregex.com
+- Ruby: http://rubular.com
+
 ## Databases
 - pgcli (postgres, command line)
   - http://pgcli.com
