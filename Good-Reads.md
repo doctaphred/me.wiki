@@ -21,3 +21,7 @@
 ## Drama (a.k.a. Tutorials and Walkthroughs)
 - Automate the Boring Stuff: https://automatetheboringstuff.com
 - Hacking Secret Cyphers with Python: http://inventwithpython.com/hacking/chapters/
+
+## Psychology
+- Generator Tricks for System Programmers: http://www.dabeaz.com/generators/index.html
+- A Curious Course on Coroutines and Concurrency: http://www.dabeaz.com/coroutines/
