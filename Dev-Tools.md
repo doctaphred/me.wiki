@@ -7,6 +7,8 @@
   - https://github.com/orf/gping
 - hexfiend: A fast and clever open source hex editor for Mac OS X.
   - http://ridiculousfish.com/hexfiend/
+- Bullshit Ipsum: like the Lorem, but with more synergy!
+  - http://bullshitipsum.com
 
 ## Databases
 - pgcli (postgres, command line)
