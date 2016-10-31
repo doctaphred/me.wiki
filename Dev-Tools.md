@@ -38,3 +38,4 @@
   - https://www.jetbrains.com/datagrip/features/
   - https://www.jetbrains.com/help/datagrip/2016.2/getting-started-with-datagrip.html
 - stress: http://people.seas.harvard.edu/~apw/stress/
+- sreplay: replay strace logs: http://people.seas.harvard.edu/%7Eapw/sreplay/
