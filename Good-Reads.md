@@ -4,12 +4,20 @@
 
 # Modern Literature
 
+## Tomes
+- Structure and Interpretation of Computer Programs: https://mitpress.mit.edu/sicp/full-text/book/book.html
+- Security Engineering: http://www.cl.cam.ac.uk/~rja14/book.html
+
 ## Novels
 - The C10K Problem: http://www.kegel.com/c10k.html
 - ØMQ - The Guide: http://zguide.zeromq.org/page:all
 
-## Novellas
+## Essays
 - move fast & break nothing: https://zachholman.com/talk/move-fast-break-nothing/
 
 ## Short Stories
 - https://medium.com/swlh/ssh-how-does-it-even-9e43586e4ffc
+
+## Drama (a.k.a. Tutorials and Walkthroughs)
+- Automate the Boring Stuff: https://automatetheboringstuff.com
+- Hacking Secret Cyphers with Python: http://inventwithpython.com/hacking/chapters/
