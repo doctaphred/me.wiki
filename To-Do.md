@@ -65,6 +65,7 @@
   - UBJSON: http://ubjson.org
   - CSON: https://github.com/bevry/cson
 - YAML
+- TOML: https://github.com/toml-lang/toml
 - MessagePack: https://msgpack.org
   - more info: https://gist.github.com/frsyuki/2908191
   - Python: https://github.com/msgpack/msgpack-python
