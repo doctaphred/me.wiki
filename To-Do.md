@@ -60,6 +60,7 @@
 - JSON
   - JSON schema: http://json-schema.org
   - HJSON: https://hjson.org
+  - UCL: https://github.com/vstakhov/libucl
   - HCL: https://github.com/hashicorp/hcl
   - BSON: http://bsonspec.org
   - UBJSON: http://ubjson.org
