@@ -63,6 +63,7 @@
   - HCL: https://github.com/hashicorp/hcl
   - BSON: http://bsonspec.org
   - UBJSON: http://ubjson.org
+  - CSON: https://github.com/bevry/cson
 - YAML
 - MessagePack: https://msgpack.org
   - more info: https://gist.github.com/frsyuki/2908191
