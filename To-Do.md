@@ -82,6 +82,9 @@
   - blog post: http://blog.cognitect.com/blog/2014/7/22/transit
 - Thrift: http://thrift.apache.org
 
+## Configuration
+- envparse: https://github.com/rconradharris/envparse
+
 ## Markup
 - http://commonmark.org
 
