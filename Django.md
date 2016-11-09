@@ -14,6 +14,8 @@
 - Yet Another Django Profiler
   - https://github.com/safarijv/yet-another-django-profiler
   - http://yet-another-django-profiler.readthedocs.io/
+- hotshot: https://docs.python.org/2/library/hotshot.html
+  - y u no py3k?? :(
 - https://github.com/omarish/django-cprofile-middleware
 - https://code.djangoproject.com/wiki/ProfilingDjango
 
