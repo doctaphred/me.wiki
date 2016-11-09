@@ -1,0 +1,21 @@
+# Recommendations
+
+- Django Debug Toolbar: lots of super helpful info on every page
+  - https://github.com/jazzband/django-debug-toolbar
+- Sentry: really good logging
+  - http://getsentry.com
+  - https://docs.sentry.io/clients/python/integrations/django/
+
+# TODO
+
+## Analysis and Monitoring
+- silk: logging and profiling with pretty tables
+  - https://github.com/django-silk/silk
+- Yet Another Django Profiler
+  - https://github.com/safarijv/yet-another-django-profiler
+  - http://yet-another-django-profiler.readthedocs.io/
+- https://github.com/omarish/django-cprofile-middleware
+- https://code.djangoproject.com/wiki/ProfilingDjango
+
+## Reading
+- https://gun.io/blog/fast-as-fuck-django-part-1-using-a-profiler/
