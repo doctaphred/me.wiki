@@ -2,6 +2,7 @@
 
 - Django Debug Toolbar: lots of super helpful info on every page
   - https://github.com/jazzband/django-debug-toolbar
+  - https://django-debug-toolbar.readthedocs.io/en/stable/
 - Sentry: really good logging
   - http://getsentry.com
   - https://docs.sentry.io/clients/python/integrations/django/
