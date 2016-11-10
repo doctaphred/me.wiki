@@ -28,6 +28,10 @@
   - https://hyper.is/
 - mitmproxy: https://github.com/mitmproxy/mitmproxy
 
+## Ops tools
+- Circus: http://circus.readthedocs.io/en/latest/
+- Supervisor: http://supervisord.org
+
 ## Web testing tools
 - https://httpbin.org
 - https://github.com/marak/Faker.js/
