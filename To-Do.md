@@ -61,6 +61,8 @@
 ## Serialization formats
 - XML
   - XML -> Python: https://github.com/stchris/untangle
+- RDF
+  - https://en.wikipedia.org/wiki/Resource_Description_Framework
 - JSON
   - JSON schema: http://json-schema.org
   - HJSON: https://hjson.org
