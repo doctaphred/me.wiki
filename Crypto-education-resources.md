@@ -1,0 +1,3 @@
+- You Are Bad At Entropy
+  - http://www.loper-os.org/bad-at-entropy/manmach.html
+  - https://www.reddit.com/r/programming/comments/1p3ti1/you_are_bad_at_entropy/
