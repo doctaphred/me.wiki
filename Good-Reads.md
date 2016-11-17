@@ -25,3 +25,6 @@
 ## Psychology
 - Generator Tricks for System Programmers: http://www.dabeaz.com/generators/index.html
 - A Curious Course on Coroutines and Concurrency: http://www.dabeaz.com/coroutines/
+
+# Recommendations (TODO)
+- https://medium.com/@lauraklein/your-job-is-not-to-write-code-d002609b117a
