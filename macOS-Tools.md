@@ -1,0 +1,2 @@
+- Command line utilities: http://lifehacker.com/eight-terminal-utilities-every-os-x-command-line-user-s-1593793109
+  - open, pbcopy, pbpaste, mdfind, screencapture, launchctl, say, diskutil, brew
