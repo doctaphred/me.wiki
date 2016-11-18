@@ -28,3 +28,4 @@
 
 # Recommendations (TODO)
 - https://medium.com/@lauraklein/your-job-is-not-to-write-code-d002609b117a
+- http://tldp.org/LDP/abs/html/index.html
