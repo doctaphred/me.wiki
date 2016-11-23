@@ -10,6 +10,9 @@
 - Bullshit Ipsum: like the Lorem, but with more synergy!
   - http://bullshitipsum.com
 
+## Time
+- strftime: http://strftime.net
+
 ## Regexes
 - Python: http://www.pyregex.com
 - Ruby: http://rubular.com
