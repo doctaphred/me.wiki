@@ -6,6 +6,8 @@
   - http://www.hammerspoon.org
 - RAML: http://raml.org
 - most (`brew install most`)
+- Docco: literate doc generator: http://jashkenas.github.io/docco/
+  - see also: pycco, dycco: https://mccutchen.github.io/dycco/
 
 ## Projects
 - toxiproxy: A proxy to simulate network and system conditions
