@@ -8,6 +8,7 @@
 - most (`brew install most`)
 - Docco: literate doc generator: http://jashkenas.github.io/docco/
   - see also: pycco, dycco: https://mccutchen.github.io/dycco/
+- roll our own private cloud: https://github.com/sovereign/sovereign
 
 ## Projects
 - toxiproxy: A proxy to simulate network and system conditions
