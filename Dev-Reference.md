@@ -1,3 +1,5 @@
 - HTTP info: https://github.com/for-GET/know-your-http-well
 - HTTP decision diagram: https://github.com/for-GET/http-decision-diagram
   - as HTML: http://for-get.github.io/http-decision-diagram/httpdd.fsm.html
+
+- strftime: http://strftime.org
