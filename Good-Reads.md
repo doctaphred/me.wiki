@@ -21,6 +21,7 @@
 ## Drama (a.k.a. Tutorials and Walkthroughs)
 - Automate the Boring Stuff: https://automatetheboringstuff.com
 - Hacking Secret Cyphers with Python: http://inventwithpython.com/hacking/chapters/
+- macOS Security and Privacy Guide: https://github.com/drduh/macOS-Security-and-Privacy-Guide
 
 ## Psychology
 - Generator Tricks for System Programmers: http://www.dabeaz.com/generators/index.html
