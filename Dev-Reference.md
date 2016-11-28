@@ -4,4 +4,5 @@
 
 - strftime: http://strftime.org
 
-- emoji cheat sheet: http://www.webpagefx.com/tools/emoji-cheat-sheet/
+- emoji cheat sheet: http://emoji-cheat-sheet.com
+  - http://www.webpagefx.com/tools/emoji-cheat-sheet/
