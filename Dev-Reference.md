@@ -3,3 +3,5 @@
   - as HTML: http://for-get.github.io/http-decision-diagram/httpdd.fsm.html
 
 - strftime: http://strftime.org
+
+- emoji cheat sheet: http://www.webpagefx.com/tools/emoji-cheat-sheet/
