@@ -2,7 +2,9 @@
 - HTTP decision diagram: https://github.com/for-GET/http-decision-diagram
   - as HTML: http://for-get.github.io/http-decision-diagram/httpdd.fsm.html
 
+# Python
 - strftime: http://strftime.org
+- format: https://pyformat.info
 
 - emoji cheat sheet: http://emoji-cheat-sheet.com
   - http://www.webpagefx.com/tools/emoji-cheat-sheet/
