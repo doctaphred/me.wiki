@@ -1,3 +1,4 @@
+# HTTP
 - HTTP info: https://github.com/for-GET/know-your-http-well
 - HTTP decision diagram: https://github.com/for-GET/http-decision-diagram
   - as HTML: http://for-get.github.io/http-decision-diagram/httpdd.fsm.html
@@ -6,5 +7,7 @@
 - strftime: http://strftime.org
 - format: https://pyformat.info
 
+
+# Tools
 - emoji cheat sheet: http://emoji-cheat-sheet.com
   - http://www.webpagefx.com/tools/emoji-cheat-sheet/
