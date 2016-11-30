@@ -5,7 +5,6 @@
 - Hammerspoon: OS X scripting
   - http://www.hammerspoon.org
 - RAML: http://raml.org
-- most (`brew install most`)
 - Docco: literate doc generator: http://jashkenas.github.io/docco/
   - see also: pycco, dycco: https://mccutchen.github.io/dycco/
 - roll our own private cloud: https://github.com/sovereign/sovereign
@@ -25,14 +24,22 @@
 - more vulnerability scanners: http://techbeacon.com/13-tools-checking-security-risk-open-source-dependencies-0
 - real-time bidirectional event-based communication: http://socket.io
 
-## Development tools
-- thimble: learning-oriented in-browser web editor
-  - https://github.com/mozilla/thimble.mozilla.org
+# Tools
+
+## General-purpose
+- most (`brew install most`)
+- lnav: "better than `tail -f`"
+  - standalone command line log file browser with great features
+  - http://lnav.org
 - Hyper.app: another JS terminal
   - https://hyper.is/
+
+## Development
+- thimble: learning-oriented in-browser web editor
+  - https://github.com/mozilla/thimble.mozilla.org
 - mitmproxy: https://github.com/mitmproxy/mitmproxy
 
-## Ops tools
+## Ops
 - Circus: http://circus.readthedocs.io/en/latest/
 - Supervisor: http://supervisord.org
 
@@ -43,7 +50,7 @@
 - https://github.com/json-schema-faker/json-schema-faker
   - http://json-schema-faker.js.org
 
-## Web stuff
+# Web stuff
 - CSS-only UI controls: http://www.cssflow.com/ui-kits
 
 ## Template engines
