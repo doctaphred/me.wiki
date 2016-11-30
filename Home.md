@@ -1,3 +1,7 @@
+Attempting to organize my random knowledge via this wiki.
+
+So far it is not working.
+
 ## Useful stuff
 - [phredutils](https://github.com/doctaphred/phredutils)
 - [ansicolor](https://github.com/doctaphred/ansicolor)
