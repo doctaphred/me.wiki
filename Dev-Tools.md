@@ -14,7 +14,7 @@
 - strftime: http://strftime.net
 
 ## Regexes
-- Python: http://www.pyregex.com
+- Python: http://www.pyregex.com, http://pythex.org/
 - Ruby: http://rubular.com
 
 ## Databases
