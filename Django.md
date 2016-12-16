@@ -24,6 +24,9 @@
 
 # TODO
 
+- Constance: dynamic settings, via the admin page
+  - https://github.com/jazzband/django-constance/
+
 ## Analysis and Monitoring
 - silk: logging and profiling with pretty tables
   - https://github.com/django-silk/silk
