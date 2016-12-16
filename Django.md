@@ -7,6 +7,21 @@
   - http://getsentry.com
   - https://docs.sentry.io/clients/python/integrations/django/
 
+- http://www.django-rest-framework.org
+
+- Tastypie
+  - http://tastypieapi.org
+  - http://django-tastypie.readthedocs.io/en/latest/index.html
+  - https://github.com/django-tastypie/django-tastypie
+  - `pip install django-tastypie`
+
+- Haystack
+  - http://haystacksearch.org
+  - https://github.com/django-haystack/django-haystack
+  - http://django-haystack.readthedocs.io/en/v2.5.0/
+  - `pip install django-haystack`
+
+
 # TODO
 
 ## Analysis and Monitoring
