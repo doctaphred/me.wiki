@@ -37,6 +37,14 @@
 - statsmodels: statistical modeling and econometrics in Python
   - http://www.statsmodels.org/stable/index.html
   - https://github.com/statsmodels/statsmodels/
+- twine: interact with PyPI
+    - https://github.com/pypa/twine
+- https://github.com/pyca/pynacl
+- dask: https://github.com/dask/dask
+- ggplot: http://ggplot.yhathq.com
 
 # Standard library modules to check out
 - faulthandler: https://docs.python.org/dev/library/faulthandler.html
+- persistent data
+    - https://docs.python.org/3.5/library/shelve.html
+    - https://code.activestate.com/recipes/576642/
