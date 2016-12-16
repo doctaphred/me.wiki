@@ -14,3 +14,6 @@
 # Tools
 - emoji cheat sheet: http://emoji-cheat-sheet.com
   - http://www.webpagefx.com/tools/emoji-cheat-sheet/
+
+# Misc
+- W3C notes on case folding: https://www.w3.org/International/wiki/Case_folding
