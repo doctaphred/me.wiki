@@ -23,6 +23,9 @@
 - Hacking Secret Cyphers with Python: http://inventwithpython.com/hacking/chapters/
 - macOS Security and Privacy Guide: https://github.com/drduh/macOS-Security-and-Privacy-Guide
 
+## Stagecraft
+- Boundaries: https://www.destroyallsoftware.com/talks/boundaries
+
 ## Psychology
 - Generator Tricks for System Programmers: http://www.dabeaz.com/generators/index.html
 - A Curious Course on Coroutines and Concurrency: http://www.dabeaz.com/coroutines/
