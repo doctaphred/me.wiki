@@ -8,6 +8,9 @@
 - strftime: http://strftime.org
 - format: https://pyformat.info
 
+# Ruby
+- http://www.zenspider.com/ruby/quickref.html
+
 # Compilers
 - http://godbolt.org/
 
