@@ -12,7 +12,8 @@
 - http://www.zenspider.com/ruby/quickref.html
 
 # Compilers
-- http://godbolt.org/
+- https://godbolt.org/
+- https://rust.godbolt.org/
 
 # Tools
 - emoji cheat sheet: http://emoji-cheat-sheet.com
