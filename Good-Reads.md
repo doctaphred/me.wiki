@@ -30,6 +30,9 @@
 - Generator Tricks for System Programmers: http://www.dabeaz.com/generators/index.html
 - A Curious Course on Coroutines and Concurrency: http://www.dabeaz.com/coroutines/
 
+## Appendix
+- https://mathiasbynens.be/demo/url-regex
+
 # Recommendations (TODO)
 - https://medium.com/@lauraklein/your-job-is-not-to-write-code-d002609b117a
 - http://tldp.org/LDP/abs/html/index.html
