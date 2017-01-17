@@ -42,6 +42,8 @@
 - https://github.com/pyca/pynacl
 - dask: https://github.com/dask/dask
 - ggplot: http://ggplot.yhathq.com
+- urwid: terminal GUIs
+  - tutorial: http://urwid.org/tutorial/index.html
 
 # Standard library modules to check out
 - faulthandler: https://docs.python.org/dev/library/faulthandler.html
