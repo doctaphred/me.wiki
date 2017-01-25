@@ -21,3 +21,6 @@ I'm trying to learn how to do Python packaging right. Here is a collection of re
 
 - pip-tools
   - https://github.com/nvie/pip-tools
+
+- pipenv
+  - https://github.com/kennethreitz/pipenv
