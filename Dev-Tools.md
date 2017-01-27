@@ -37,6 +37,7 @@
 ## Web dev
 - Postman: way nicer than curl
   - https://www.getpostman.com
+- http://neverssl.com/
 
 ## Fun
 - cdecl: "C gibberish ↔ English"
