@@ -11,6 +11,7 @@
 ## Novels
 - The C10K Problem: http://www.kegel.com/c10k.html
 - ØMQ - The Guide: http://zguide.zeromq.org/page:all
+- Facebook Is Collecting This: http://veekaybee.github.io/facebook-is-collecting-this/
 
 ## Essays
 - move fast & break nothing: https://zachholman.com/talk/move-fast-break-nothing/
