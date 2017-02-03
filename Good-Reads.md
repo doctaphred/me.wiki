@@ -15,6 +15,7 @@
 ## Essays
 - move fast & break nothing: https://zachholman.com/talk/move-fast-break-nothing/
 - The String Type is Broken: https://mortoray.com/2013/11/27/the-string-type-is-broken/
+- Ten Immutable Laws Of Security (Version 2.0) https://technet.microsoft.com/en-us/library/hh278941.aspx
 
 ## Short Stories
 - https://medium.com/swlh/ssh-how-does-it-even-9e43586e4ffc
