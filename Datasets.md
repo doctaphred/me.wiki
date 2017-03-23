@@ -1,0 +1,2 @@
+- https://www.reddit.com/r/bigquery/comments/3cej2b/17_billion_reddit_comments_loaded_on_bigquery/
+- https://github.com/fivethirtyeight/data/
