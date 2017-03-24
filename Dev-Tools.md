@@ -34,10 +34,11 @@
   - https://eggerapps.at/postico/
   - note: fairly annoying nagware
 
-## Web dev
+## Networking
 - Postman: way nicer than curl
   - https://www.getpostman.com
 - http://neverssl.com/
+- https://badssl.com/
 
 ## Fun
 - cdecl: "C gibberish ↔ English"
