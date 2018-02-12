@@ -1,0 +1,1 @@
+Python 2 Mock library: http://www.voidspace.org.uk/python/mock/patch.html
